@@ -38,7 +38,19 @@ Before updating an existing installation, export a full backup from **Settings â
 
 The diary works offline. Internet is needed for account actions and cloud sync. The app records the care you choose; it does not control terrarium equipment or connect to sensors.
 
-<!-- Add only screenshots selected by the author. See docs/SCREENSHOTS.md. -->
+## Screenshots
+
+Tap a screenshot to open the full image.
+
+<p align="center">
+  <a href="assets/screenshots/en-pet-profile.webp"><img src="assets/screenshots/en-pet-profile.webp" width="240" alt="Pet profile and quick records"></a>
+  <a href="assets/screenshots/en-routine.webp"><img src="assets/screenshots/en-routine.webp" width="240" alt="Care schedule"></a>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/en-growth.webp"><img src="assets/screenshots/en-growth.webp" width="240" alt="Growth history"></a>
+  <a href="assets/screenshots/en-terrarium.webp"><img src="assets/screenshots/en-terrarium.webp" width="240" alt="Terrarium care"></a>
+</p>
 
 ## Optional sync and local photos
 

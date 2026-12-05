@@ -38,7 +38,19 @@
 
 Сам дневник работает без интернета. Интернет нужен для аккаунта и синхронизации. Показатели и режим ухода задаются владельцем вручную; приложение не подключается к датчикам и не управляет оборудованием.
 
-<!-- Здесь можно разместить скриншоты, выбранные автором. См. docs/SCREENSHOTS.md. -->
+## Скриншоты
+
+Нажми на скриншот, чтобы открыть его целиком.
+
+<p align="center">
+  <a href="assets/screenshots/ru-pet-profile.webp"><img src="assets/screenshots/ru-pet-profile.webp" width="240" alt="Карточка питомца и быстрые отметки"></a>
+  <a href="assets/screenshots/ru-routine.webp"><img src="assets/screenshots/ru-routine.webp" width="240" alt="Расписание ухода"></a>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/ru-growth.webp"><img src="assets/screenshots/ru-growth.webp" width="240" alt="История роста"></a>
+  <a href="assets/screenshots/ru-terrarium.webp"><img src="assets/screenshots/ru-terrarium.webp" width="240" alt="Уход за террариумом"></a>
+</p>
 
 ## Синхронизация и фотографии
 
