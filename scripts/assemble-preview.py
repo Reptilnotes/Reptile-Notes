@@ -5,7 +5,7 @@ import json
 
 
 def assemble(root: Path) -> Path:
-    source = root / "release-assets/v0.2.13"
+    source = root / "release-assets/v0.2.16"
     manifest = json.loads((source / "manifest.json").read_text())
     output = root / "release-output"
     output.mkdir(exist_ok=True)

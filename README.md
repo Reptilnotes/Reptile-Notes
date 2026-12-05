@@ -12,7 +12,7 @@ Keep your pets, feeding records, growth measurements and terrarium care in one p
 
 ## Download
 
-**[Download Reptile Notes 0.2.13 for Android](https://github.com/Reptilnotes/Reptile-Notes/releases/download/v0.2.13/Reptile-Notes-0.2.13-preview.apk)**
+**[Download Reptile Notes 0.2.16 for Android](https://github.com/Reptilnotes/Reptile-Notes/releases/download/v0.2.16/Reptile-Notes-0.2.16-preview.apk)**
 
 This is an **early-access preview**, not a Google Play release. It supports **Android 8.0 and newer**. Updates are currently installed manually.
 
@@ -22,7 +22,16 @@ This is an **early-access preview**, not a Google Play release. It supports **An
 
 Before updating an existing installation, export a full backup from **Settings → Data management**. You can install this preview over the earlier Reptile Notes preview without uninstalling it.
 
-[Release notes and files](https://github.com/Reptilnotes/Reptile-Notes/releases/tag/v0.2.13)
+[Release notes and files](https://github.com/Reptilnotes/Reptile-Notes/releases/tag/v0.2.16)
+
+## New in 0.2.16
+
+- A separate Activity tab with condition and movement charts.
+- Persistent undo for task completion and skips, including a reviewed restoration form for older records.
+- Automatic misting schedules with multiple daily times and optional schedule-derived records.
+- Correct upcoming-task filtering on Today and a clearer dark theme.
+
+[All changes since 0.2.13](CHANGELOG.md) · [Русский](docs/CHANGES_0.2.16.ru.md)
 
 ## What you can track
 

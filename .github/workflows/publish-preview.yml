@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - release-assets/v0.2.13/**
+      - release-assets/v0.2.16/**
       - .github/workflows/publish-preview.yml
       - scripts/assemble-preview.py
   workflow_dispatch:
@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: publish-preview-0.2.13
+  group: publish-preview-0.2.16
   cancel-in-progress: false
 
 jobs:
@@ -33,17 +33,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          TAG: v0.2.13
-          APK: release-output/Reptile-Notes-0.2.13-preview.apk
+          TAG: v0.2.16
+          APK: release-output/Reptile-Notes-0.2.16-preview.apk
           CHECKSUM: release-output/SHA256SUMS.txt
         run: |
           set -euo pipefail
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --target "$GITHUB_SHA" --draft --prerelease \
-              --title "Reptile Notes 0.2.13 — Android preview" \
-              --notes-file release-assets/v0.2.13/RELEASE_NOTES.md
+              --title "Reptile Notes 0.2.16 — Android preview" \
+              --notes-file release-assets/v0.2.16/RELEASE_NOTES.md
           fi
           gh release upload "$TAG" "$APK" "$CHECKSUM" --clobber
           gh release edit "$TAG" --draft=false --prerelease \
-            --title "Reptile Notes 0.2.13 — Android preview" \
-            --notes-file release-assets/v0.2.13/RELEASE_NOTES.md
+            --title "Reptile Notes 0.2.16 — Android preview" \
+            --notes-file release-assets/v0.2.16/RELEASE_NOTES.md
