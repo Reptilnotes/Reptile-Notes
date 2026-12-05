@@ -1,0 +1,23 @@
+{
+  "version": "0.2.13",
+  "filename": "Reptile-Notes-0.2.13-preview.apk",
+  "size": 18171555,
+  "sha256": "28800edc46b91ac14410cdd2c2b3a516d796a9d7e80a633153b5c6b338378c6e",
+  "parts": [
+    {
+      "name": "apk.part01",
+      "size": 8388606,
+      "sha256": "c234b6e038c53a5fd2996ff8ea109cc0a76bc0ffa1f03c068b69a520f1a9ed60"
+    },
+    {
+      "name": "apk.part02",
+      "size": 8388606,
+      "sha256": "3140c8adf8b6604532d30a21bdac1dabe4c9a9790cc86216420cb9a34f6d9825"
+    },
+    {
+      "name": "apk.part03",
+      "size": 1394343,
+      "sha256": "22495372f3f53f5d7523d86946cd6d8e566f1935fc79383b3819d9f3dc6cc7a7"
+    }
+  ]
+}

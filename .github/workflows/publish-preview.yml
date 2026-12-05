@@ -1,0 +1,49 @@
+name: Publish Android preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - release-assets/v0.2.13/**
+      - .github/workflows/publish-preview.yml
+      - scripts/assemble-preview.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-preview-0.2.13
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out publication files
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify and assemble the existing installer
+        run: python3 scripts/assemble-preview.py
+      - name: Publish the preview installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: v0.2.13
+          APK: release-output/Reptile-Notes-0.2.13-preview.apk
+          CHECKSUM: release-output/SHA256SUMS.txt
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --draft --prerelease \
+              --title "Reptile Notes 0.2.13 — Android preview" \
+              --notes-file release-assets/v0.2.13/RELEASE_NOTES.md
+          fi
+          gh release upload "$TAG" "$APK" "$CHECKSUM" --clobber
+          gh release edit "$TAG" --draft=false --prerelease \
+            --title "Reptile Notes 0.2.13 — Android preview" \
+            --notes-file release-assets/v0.2.13/RELEASE_NOTES.md
