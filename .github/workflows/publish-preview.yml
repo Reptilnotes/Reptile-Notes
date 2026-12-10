@@ -1,21 +1,16 @@
 name: Publish Android preview
-
 on:
   push:
     branches: [main]
     paths:
-      - release-assets/v0.2.16/**
+      - release-assets/v0.3.2/**
       - .github/workflows/publish-preview.yml
-      - scripts/assemble-preview.py
   workflow_dispatch:
-
 permissions:
   contents: read
-
 concurrency:
-  group: publish-preview-0.2.16
+  group: publish-preview-0.3.2
   cancel-in-progress: false
-
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -27,23 +22,33 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Verify and assemble the existing installer
-        run: python3 scripts/assemble-preview.py
+      - name: Download and verify the existing signed installer
+        run: |
+          set -euo pipefail
+          mkdir -p release-output
+          curl --fail --location --retry 3 --max-time 120 \
+            https://reptile-notes.supernatural-w-s-d.chatgpt.site/downloads/Reptile-Notes-0.3.2-preview.apk \
+            --output release-output/Reptile-Notes-0.3.2-preview.apk
+          printf '%s  %s\n' \
+            cbbc4a0ca3ff3e0499f24a6f0ac8f80d33c9f877b4809e9feb599f8c8fb798f9 \
+            Reptile-Notes-0.3.2-preview.apk > release-output/SHA256SUMS.txt
+          (cd release-output && sha256sum --check SHA256SUMS.txt)
+          test "$(stat -c '%s' release-output/Reptile-Notes-0.3.2-preview.apk)" = 18242237
       - name: Publish the preview installer
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          TAG: v0.2.16
-          APK: release-output/Reptile-Notes-0.2.16-preview.apk
+          TAG: v0.3.2
+          APK: release-output/Reptile-Notes-0.3.2-preview.apk
           CHECKSUM: release-output/SHA256SUMS.txt
         run: |
           set -euo pipefail
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --target "$GITHUB_SHA" --draft --prerelease \
-              --title "Reptile Notes 0.2.16 — Android preview" \
-              --notes-file release-assets/v0.2.16/RELEASE_NOTES.md
+              --title "Reptile Notes 0.3.2 — Android preview" \
+              --notes-file release-assets/v0.3.2/RELEASE_NOTES.md
           fi
           gh release upload "$TAG" "$APK" "$CHECKSUM" --clobber
           gh release edit "$TAG" --draft=false --prerelease \
-            --title "Reptile Notes 0.2.16 — Android preview" \
-            --notes-file release-assets/v0.2.16/RELEASE_NOTES.md
+            --title "Reptile Notes 0.3.2 — Android preview" \
+            --notes-file release-assets/v0.3.2/RELEASE_NOTES.md
