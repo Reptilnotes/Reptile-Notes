@@ -19,4 +19,4 @@ Android 8.0+. Back up your records and install this APK over your existing previ
 
 Web app / Сайт: https://reptile-notes.vercel.app/
 
-SHA-256: `eda13c71af06a06e997038a21fd6f169e92cae5972e7afc53e7eb0e97e479ee2`
+SHA-256: `14ee9531796bb89929332108c942cb44fbf17e50d272078e7d1161946c210ba4`
