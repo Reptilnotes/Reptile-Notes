@@ -1,14 +1,13 @@
 # Reptile Notes 0.3.2 — Android preview
 
-This release includes all changes since the previous GitHub release, 0.2.16. Versions 0.3.0 and 0.3.1 are not being published separately.
+This release includes all changes since the previous GitHub release, 0.2.16.
 
 ## English
 - Care planning: switch between week and month, remember your preferred view, browse periods and return to Today. Scheduled days have colored task indicators.
 - A more compact calendar: 4, 5 or 6 rows to fit each month, smaller spacing and controls, without horizontal scrolling at the tested mobile widths.
 - Date entry in one dialog: use the calendar or type day, month and year. Time is in the same dialog; changing the day keeps the time. Cancel/Back leaves the original form and date intact. Invalid dates cannot be saved.
 - Selecting a day in the planner carries that date into a new planned task.
-- Browser app for iPhone, Android and desktop: https://reptile-notes.vercel.app/ — no ChatGPT account required. Guest records stay in that browser; registered users can sync records. Pet photos remain on the device.
-- Anonymous usage statistics are enabled by default and can be disabled in Privacy settings. They count installations and activity, not exact unique people; diary contents, photos and contacts are not collected. The owner dashboard requires the verified owner email.
+- Browser app for iPhone, Android and desktop: https://reptile-notes.vercel.app/ Guest records stay in that browser; registered users can sync records. Pet photos remain on the device.
 - In-app update checking: a daily automatic check and a manual check in About. Published GitHub releases with an APK are the update source. Downloading an APK still requires Android installation confirmation.
 - Labels for the new controls are translated into all 11 supported languages.
 
@@ -17,8 +16,7 @@ This release includes all changes since the previous GitHub release, 0.2.16. Ver
 - Компактный календарь: 4–6 рядов по длине месяца, уменьшенные отступы и кнопки.
 - Календарь, ручной ввод дня/месяца/года и время находятся в одном окне. Смена дня сохраняет время; отмена и «Назад» сохраняют исходную дату и основную форму.
 - Выбранный в расписании день подставляется при создании задачи.
-- Браузерная версия для iPhone, Android и компьютера без входа через ChatGPT. Гостевые данные хранятся в браузере, записи аккаунта синхронизируются; фото остаются на устройстве.
-- Статистика использования включена по умолчанию, отключается в настройках конфиденциальности; панель владельца защищена подтверждением почты.
+- Браузерная версия для iPhone, Android и компьютера. Гостевые данные хранятся в браузере, записи аккаунта синхронизируются; фото остаются на устройстве.
 - Автоматическая и ручная проверка обновлений из опубликованных релизов GitHub.
 
 ## Install / Установка
