@@ -2,7 +2,7 @@
 
 # Reptile Notes
 
-**A free Android diary for reptile keepers.**
+**A free diary for reptile keepers, on the web and Android.**
 
 Keep your pets, feeding records, growth measurements and terrarium care in one place. Record everyday events quickly, set your own reminders and look back at changes over time.
 
@@ -10,28 +10,18 @@ Keep your pets, feeding records, growth measurements and terrarium care in one p
 
 [Русский](README.ru.md) · [Privacy](PRIVACY.md) · [Account deletion](ACCOUNT_DELETION.md)
 
-## Download
+## Open or download
 
-**[Download Reptile Notes 0.2.16 for Android](https://github.com/Reptilnotes/Reptile-Notes/releases/download/v0.2.16/Reptile-Notes-0.2.16-preview.apk)**
+**[Open Reptile Notes in your browser](https://reptile-notes.vercel.app/)** on iPhone, iPad or a computer. No installation required.
 
-This is an **early-access preview**, not a Google Play release. It supports **Android 8.0 and newer**. Updates are currently installed manually.
+**[Download the Reptile Notes 0.3.3 Android preview](https://github.com/Reptilnotes/Reptile-Notes/releases/tag/v0.3.3)** for Android 8.0 or newer. This is an early-access build, not a Google Play release.
 
-1. Download the APK from the release linked above.
-2. Open it on your Android phone. Android may ask you to allow installation from the browser or file manager you used.
-3. Open Reptile Notes and choose guest mode or create an optional account.
+1. Download the APK from the release page and open it on your Android phone. Android may ask you to allow installation from your browser or file manager.
+2. Open Reptile Notes and continue as a guest or create an account.
 
-Before updating an existing installation, export a full backup from **Settings → Data management**. You can install this preview over the earlier Reptile Notes preview without uninstalling it.
+Starting with 0.3.3, the Android app offers new versions when they're available. You still confirm installation. You can install 0.3.3 over the previous preview without uninstalling it. To protect important photos or attachments, export a full backup from **Settings → Data management** first.
 
-[Release notes and files](https://github.com/Reptilnotes/Reptile-Notes/releases/tag/v0.2.16)
-
-## New in 0.2.16
-
-- A separate Activity tab with condition and movement charts.
-- Persistent undo for task completion and skips, including a reviewed restoration form for older records.
-- Automatic misting schedules with multiple daily times and optional schedule-derived records.
-- Correct upcoming-task filtering on Today and a clearer dark theme.
-
-[All changes since 0.2.13](CHANGELOG.md) · [Русский](docs/CHANGES_0.2.16.ru.md)
+[What's new in 0.3.3](https://github.com/Reptilnotes/Reptile-Notes/releases/tag/v0.3.3) · [Earlier changes](CHANGELOG.md)
 
 ## What you can track
 
@@ -45,7 +35,7 @@ Before updating an existing installation, export a full backup from **Settings �
 - **Supplies and breeding:** inventory, pairing and clutch records.
 - **Sharing and backup:** a shareable pet card, exports and a full backup with photos and documents.
 
-The diary works offline. Internet is needed for account actions and cloud sync. The app records the care you choose; it does not control terrarium equipment or connect to sensors.
+The Android app works offline. Internet is needed for account actions and cloud sync. The app records the care you choose; it does not control terrarium equipment or connect to sensors.
 
 ## Screenshots
 
@@ -65,7 +55,7 @@ Tap a screenshot to open the full image.
 
 You can use the diary without an account. After signing in, you can separately enable sync for your diary records.
 
-**Photos, PDFs and other attachments stay on your phone. They are not uploaded to Supabase or included in cloud sync.** Move them to another device using a full backup archive. The backup archive is not encrypted, so store it somewhere private.
+**Photos, PDFs and other attachments stay on the device where you add them. They are not uploaded to Supabase or included in cloud sync.** Move them to another device using a full backup archive. The backup archive is not encrypted, so store it somewhere private.
 
 Signing out or turning sync off does not delete records already in the cloud. Deleting the account removes its cloud diary; local records stay on the phone. Read the [privacy policy](PRIVACY.md) and [account deletion instructions](ACCOUNT_DELETION.md).
 
